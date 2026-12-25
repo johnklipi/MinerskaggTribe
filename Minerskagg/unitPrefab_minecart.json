@@ -1,0 +1,36 @@
+{
+	"skinnedKey": {
+		"unitType": "minecart",
+		"tribeType": "none",
+		"skinType": "default"
+	},
+	"headPositionMarker": "head",
+	"visualParts": [
+		{
+			"defaultSpriteName": "head",
+			"coordinates": [-0.0475, 0.1063],
+			"sortingOrderOverride": 2,
+			"outlineSortingOrderOverride": -1
+		},
+		{
+			"defaultSpriteName": "unit_boat",
+			"coordinates": [0.0076, 0.0886],
+			"sortingOrderOverride": 0,
+			"outlineSortingOrderOverride": -1
+		},
+		{
+			"defaultSpriteName": "unit_boat_tint",
+			"coordinates": [0.0174, 0.1402],
+			"tintable": true,
+			"sortingOrderOverride": 1,
+			"outlineSortingOrderOverride": -1
+		},
+		{
+			"defaultSpriteName": "unit_battleship_sail",
+			"coordinates": [0.0898, 0.1812],
+			"scale": [0.91, 0.91],
+			"sortingOrderOverride": 3,
+			"outlineSortingOrderOverride": -1
+		}
+	]
+}

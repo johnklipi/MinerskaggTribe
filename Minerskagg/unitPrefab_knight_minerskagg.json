@@ -1,0 +1,49 @@
+{
+	"skinnedKey": {
+		"unitType": "knight",
+		"tribeType": "minerskagg",
+		"skinType": "default"
+	},
+	"headPositionMarker": "head",
+	"visualParts": [
+		{
+			"defaultSpriteName": "head",
+			"coordinates": [-0.015, 0.358],
+			"sortingOrderOverride": 3,
+			"outlineSortingOrderOverride": -1
+		},
+		{
+			"defaultSpriteName": "body_knight",
+			"coordinates": [-0.017, 0.255],
+			"sortingOrderOverride": 2,
+			"outlineSortingOrderOverride": -1
+		},
+		{
+			"defaultSpriteName": "bodytint_knight",
+			"coordinates": [-0.017, 0.255],
+			"tintable": true,
+			"sortingOrderOverride": 1,
+			"outlineSortingOrderOverride": -1
+		},
+		{
+			"defaultSpriteName": "body_knighthorse",
+			"coordinates": [0, 0.253],
+			"sortingOrderOverride": 5,
+			"outlineSortingOrderOverride": -1
+		},
+		{
+			"defaultSpriteName": "bodytint_knighthorse",
+			"coordinates": [0, 0.253],
+			"tintable": true,
+			"sortingOrderOverride": 4,
+			"outlineSortingOrderOverride": -1
+		},
+		{
+			"defaultSpriteName": "animals_knight",
+			"coordinates": [-0.001, 0.084],
+			"scale": [1.125, 1.125],
+			"sortingOrderOverride": 0,
+			"outlineSortingOrderOverride": -1
+		}
+	]
+}

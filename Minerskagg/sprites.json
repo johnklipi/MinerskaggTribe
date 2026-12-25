@@ -1,229 +1,295 @@
 {
-	"fruit_minerskagg_": {
+	"fruit_minerskagg": {
 		"pixelsPerUnit": 1280
 	},
-	"fruit_minerskurk_": {
+	"fruit_minerskurk": {
 		"pixelsPerUnit": 1280
 	},
-	"fruit_outline_minerskagg_": {
+	"fruit_minerskagg_outline": {
 		"pixelsPerUnit": 1280
 	},
-	"fruit_outline_minerskurk_": {
+	"fruit_minerskurk_outline": {
 		"pixelsPerUnit": 1280
 	},
-	"game_minerskagg_": {
+	"game_minerskagg": {
 		"pixelsPerUnit": 960
 	},
-	"game_minerskurk_": {
+	"game_minerskurk": {
 		"pixelsPerUnit": 960
 	},
-	"game_outline_minerskagg_": {
+	"game_minerskagg_outline": {
 		"pixelsPerUnit": 960
 	},
-	"game_outline_minerskurk_": {
+	"game_minerskurk_outline": {
 		"pixelsPerUnit": 864
 	},
-	"harvestfruit_minerskagg_": {
+	"harvestfruit_minerskagg": {
 		"pixelsPerUnit": 1280
 	},
-	"hunting_minerskagg_": {
+	"harvestfruit_minerskurk": {
 		"pixelsPerUnit": 1280
 	},
-	"harvestfruit_minerskurk_": {
-		"pixelsPerUnit": 1280
+	"animals_rider_minerskurk": {
+		"pixelsPerUnit": 960
 	},
-	"hunting_minerskurk_": {
-		"pixelsPerUnit": 1280
-	},
-	"house_minerskagg_1": {
+	"house_1_minerskagg": {
 		"pixelsPerUnit": 1800,
 		"pivot": [0.5, 0.05]
 	},
-	"house_minerskagg_2": {
+	"house_2_minerskagg": {
 		"pixelsPerUnit": 1800,
 		"pivot": [0.5, 0.05]
 	},
-	"house_minerskagg_3": {
+	"house_3_minerskagg": {
 		"pixelsPerUnit": 1800,
 		"pivot": [0.5, 0.05]
 	},
-	"house_minerskagg_4": {
+	"house_4_minerskagg": {
 		"pixelsPerUnit": 1800,
 		"pivot": [0.5, 0.05]
 	},
-	"house_minerskagg_5": {
+	"house_5_minerskagg": {
 		"pixelsPerUnit": 1800,
 		"pivot": [0.5, 0.05]
 	},
-	"house_minerskagg_7": {
+	"house_7_minerskagg": {
 		"pixelsPerUnit": 1800,
 		"pivot": [0.5, 0.05]
 	},
-	"house_minerskurk_1": {
+	"house_1_minerskurk": {
 		"pixelsPerUnit": 1800,
 		"pivot": [0.5, 0.05]
 	},
-	"house_minerskurk_2": {
+	"house_2_minerskurk": {
 		"pixelsPerUnit": 1800,
 		"pivot": [0.5, 0.05]
 	},
-	"house_minerskurk_3": {
+	"house_3_minerskurk": {
 		"pixelsPerUnit": 1800,
 		"pivot": [0.5, 0.05]
 	},
-	"house_minerskurk_4": {
+	"house_4_minerskurk": {
 		"pixelsPerUnit": 1800,
 		"pivot": [0.5, 0.05]
 	},
-	"house_minerskurk_5": {
+	"house_5_minerskurk": {
 		"pixelsPerUnit": 1800,
 		"pivot": [0.5, 0.05]
 	},
-	"house_minerskurk_7": {
+	"house_7_minerskurk": {
 		"pixelsPerUnit": 1800,
 		"pivot": [0.5, 0.05]
 	},
-	"factory__0": {
+	"factory_0": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory__1": {
+	"factory_1": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory__2": {
+	"factory_2": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory__3": {
+	"factory_3": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory__4": {
+	"factory_4": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory__5": {
+	"factory_5": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory__6": {
+	"factory_6": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory__7": {
+	"factory_7": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory__8": {
+	"factory_8": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory_minerskurk_0": {
+	"factory_0_minerskurk": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory_minerskurk_1": {
+	"factory_1_minerskurk": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory_minerskurk_2": {
+	"factory_2_minerskurk": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory_minerskurk_3": {
+	"factory_3_minerskurk": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory_minerskurk_4": {
+	"factory_4_minerskurk": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory_minerskurk_5": {
+	"factory_5_minerskurk": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory_minerskurk_6": {
+	"factory_6_minerskurk": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory_minerskurk_7": {
+	"factory_7_minerskurk": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"factory_minerskurk_8": {
+	"factory_8_minerskurk": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"monument1_minerskagg_": {
+	"monument1_minerskagg": {
 		"pixelsPerUnit": 792
 	},
-	"monument2_minerskagg_": {
+	"monument2_minerskagg": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.125]
 	},
-	"monument3_minerskagg_": {
+	"monument3_minerskagg": {
 		"pixelsPerUnit": 1056
 	},
-	"monument4_minerskagg_": {
+	"monument4_minerskagg": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.25]
 	},
-	"monument5_minerskagg_": {
+	"monument5_minerskagg": {
 		"pixelsPerUnit": 1056
 	},
-	"monument6_minerskagg_": {
+	"monument6_minerskagg": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.4]
 	},
-	"monument7_minerskagg_": {
+	"monument7_minerskagg": {
 		"pixelsPerUnit": 792,
 		"pivot": [0.5, 0.25]
 	},
-	"weapon_club_dynamiter__": {
+	"weapon_club_dynamiter": {
 		"pixelsPerUnit": 660,
 		"pivot": [1, 0.5]
 	},
-	"animals_rider_minerskagg_": {
+	"animals_rider_minerskagg": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.4, 0.35]
 	},
-	"animals_berserker_minerskagg_": {
+	"animals_berserker_minerskagg": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.4, 0.35]
 	},
-	"animals_knight_minerskagg_": {
+	"animals_knight_minerskagg": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.4, 0.35]
 	},
-	"weapon_club_berserker__": {
+	"weapon_club_berserker": {
 		"pixelsPerUnit": 792,
 		"pivot": [0.4, 0.65]
 	},
-	"yellowshard__": {
+	"yellowshard": {
 		"pixelsPerUnit": 1480
 	},
-	"purpleshard__": {
+	"purpleshard": {
 		"pixelsPerUnit": 1480
 	},
-	"blueshard__": {
+	"blueshard": {
 		"pixelsPerUnit": 1480
 	},
-	"yellowshard_outline__": {
+	"yellowshard_outline": {
 		"pixelsPerUnit": 1330
 	},
-	"purpleshard_outline__": {
+	"purpleshard_outline": {
 		"pixelsPerUnit": 1330
 	},
-	"blueshard_outline__": {
+	"blueshard_outline": {
 		"pixelsPerUnit": 1330
 	},
-	"boat_golem__": {
+	"boat_golem": {
 		"pixelsPerUnit": 1056,
 		"pivot": [0.5, 0.5]
 	},
-	"boat_golem_outline__": {
+	"boat_golem_outline": {
 		"pixelsPerUnit": 975,
 		"pivot": [0.5, 0.5]
+	},
+	"factory": {
+		"spriteOrigin": {
+			"name": "factory_0"
+		}
+	},
+	"factory_minerskurk": {
+		"spriteOrigin": {
+			"name": "factory_0_minerskurk"
+		}
+	},
+	"animals_knight_minerskurk": {
+		"spriteOrigin": {
+			"name": "animals_rider_minerskurk"
+		}
+	},
+	"head_minerskurk_outline": {
+		"spriteOrigin": {
+			"name": "head_minerskurk"
+		},
+		"outline": {
+			"thickness": 20,
+			"blur": 32
+		}
+	},
+	"weapon_club_dynamiter_outline": {
+		"spriteOrigin": {
+			"name": "weapon_club_dynamiter"
+		},
+		"outline": {
+			"thickness": 20,
+			"blur": 32
+		}
+	},
+	"animals_rider_minerskagg_outline": {
+		"spriteOrigin": {
+			"name": "animals_rider_minerskagg"
+		},
+		"outline": {
+			"thickness": 20,
+			"blur": 32
+		}
+	},
+	"animals_rider_minerskurk_outline": {
+		"spriteOrigin": {
+			"name": "animals_rider_minerskurk"
+		},
+		"outline": {
+			"thickness": 20,
+			"blur": 32
+		}
+	},
+	"animals_knight_minerskagg_outline": {
+		"spriteOrigin": {
+			"name": "animals_knight_minerskagg"
+		},
+		"outline": {
+			"thickness": 20,
+			"blur": 32
+		}
+	},
+	"animals_knight_minerskurk_outline": {
+		"spriteOrigin": {
+			"name": "animals_rider_minerskurk"
+		},
+		"outline": {
+			"thickness": 20,
+			"blur": 32
+		}
 	}
 }

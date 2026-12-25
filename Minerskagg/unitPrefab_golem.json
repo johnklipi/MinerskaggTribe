@@ -1,0 +1,14 @@
+{
+	"skinnedKey": {
+		"unitType": "golem",
+		"tribeType": "none",
+		"skinType": "default"
+	},
+	"headPositionMarker": "boat_golem",
+	"visualParts": [
+		{
+			"defaultSpriteName": "boat_golem",
+			"coordinates": [-0.024, 0.141]
+		}
+	]
+}

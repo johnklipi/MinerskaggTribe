@@ -1,0 +1,35 @@
+{
+	"skinnedKey": {
+		"unitType": "dynamiter",
+		"tribeType": "none",
+		"skinType": "default"
+	},
+	"headPositionMarker": "head",
+	"visualParts": [
+		{
+			"defaultSpriteName": "head",
+			"coordinates": [-0.013, 0.215],
+			"sortingOrderOverride": 2,
+			"outlineSortingOrderOverride": -1
+		},
+		{
+			"defaultSpriteName": "body_default",
+			"coordinates": [-0.012, 0.147],
+			"sortingOrderOverride": 1,
+			"outlineSortingOrderOverride": -1
+		},
+		{
+			"defaultSpriteName": "bodytint_default",
+			"coordinates": [-0.012, 0.147],
+			"tintable": true,
+			"sortingOrderOverride": 0,
+			"outlineSortingOrderOverride": -1
+		},
+		{
+			"defaultSpriteName": "weapon_club_dynamiter",
+			"coordinates": [-0.0426, 0.1245],
+			"sortingOrderOverride": 3,
+			"outlineSortingOrderOverride": -1
+		}
+	]
+}

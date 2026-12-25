@@ -1,0 +1,41 @@
+{
+	"skinnedKey": {
+		"unitType": "rider",
+		"tribeType": "minerskagg",
+		"skinType": "default"
+	},
+	"headPositionMarker": "head",
+	"visualParts": [
+		{
+			"defaultSpriteName": "head",
+			"coordinates": [-0.012, 0.3347],
+			"sortingOrderOverride": 3,
+			"outlineSortingOrderOverride": -1
+		},
+		{
+			"defaultSpriteName": "body_rider",
+			"coordinates": [-0.012, 0.267],
+			"sortingOrderOverride": 2,
+			"outlineSortingOrderOverride": -1
+		},
+		{
+			"defaultSpriteName": "bodytint_rider",
+			"coordinates": [-0.012, 0.267],
+			"tintable": true,
+			"sortingOrderOverride": 1,
+			"outlineSortingOrderOverride": -1
+		},
+		{
+			"defaultSpriteName": "weapon_club",
+			"coordinates": [-0.043, 0.252],
+			"sortingOrderOverride": 4,
+			"outlineSortingOrderOverride": -1
+		},
+		{
+			"defaultSpriteName": "animals_rider",
+			"coordinates": [0.0056, 0.092],
+			"sortingOrderOverride": 0,
+			"outlineSortingOrderOverride": -1
+		}
+	]
+}

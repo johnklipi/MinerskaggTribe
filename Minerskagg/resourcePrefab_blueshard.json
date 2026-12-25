@@ -1,0 +1,11 @@
+{
+	"resourceType": "blueshard",
+	"visualParts": [
+		{
+			"defaultSpriteName": "blueshard",
+			"skinningLogic": "UseClimate",
+			"coordinates": [-0.002, -0.0023],
+			"scale": [0.64, 0.64]
+		}
+	]
+}

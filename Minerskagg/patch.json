@@ -75,7 +75,8 @@
 				"dig"
 			],
 			"shouldSuggestUnlock": true,
-			"idx": -1
+			"idx": -1,
+			"prefab": true
 		},
 		"diggypurple": {
 			"cost": 5,
@@ -94,7 +95,8 @@
 				"dig"
 			],
 			"shouldSuggestUnlock": true,
-			"idx": -1
+			"idx": -1,
+			"prefab": true
 		},
 		"diggyblue": {
 			"cost": 5,
@@ -113,7 +115,8 @@
 				"dig"
 			],
 			"shouldSuggestUnlock": true,
-			"idx": -1
+			"idx": -1,
+			"prefab": true
 		},
 		"factory": {
 			"cost": 5,
@@ -159,7 +162,8 @@
 					"population": 2
 				}
 			],
-			"idx": -1
+			"idx": -1,
+			"prefab": true
 		},
 		"rail": {
 			"cost": 4,
@@ -177,7 +181,8 @@
 				"discrete"
 			],
 			"maxLevel": 0,
-			"idx": -1
+			"idx": -1,
+			"prefab": true
 		},
 		"railway": {
 			"cost": 4,
@@ -217,7 +222,8 @@
 					"population": 1
 				}
 			],
-			"idx": -1
+			"idx": -1,
+			"prefab": true
 		},
 		"exploretile": {
 			"maxLevel": 0,
@@ -310,8 +316,7 @@
 				"splash"
 			],
 			"promotionLimit": 3,
-			"idx": -1,
-			"prefab": "warrior"
+			"idx": -1
 		},
 		"minecart": {
 			"health": 100,
@@ -330,8 +335,7 @@
 			],
 			"weapon": 16,
 			"promotionLimit": 0,
-			"idx": -1,
-			"prefab": "boat"
+			"idx": -1
 		},
 		"golem": {
 			"health": 400,
@@ -348,7 +352,6 @@
 				"push"
 			],
 			"promotionLimit": 0,
-			"prefab": "transportship",
 			"idx": -1
 		}
 	},
